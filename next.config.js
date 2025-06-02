@@ -12,11 +12,7 @@ const nextConfig = {
   async rewrites() {
     return [
       {
-        source: "/blog",
-        destination: "https://zagorie.ru/upload/iblock/4ea/4eae10bf98dde4f7356ebef161d365d5.pdf",
-      },
-      {
-        source: "/download",
+        source: "/api/download",
         destination: "https://zagorie.ru/upload/iblock/4ea/4eae10bf98dde4f7356ebef161d365d5.pdf",
       },
     ]
